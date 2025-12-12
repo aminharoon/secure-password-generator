@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: black;
+  color: white;
+}
+main {
+  height: 100%;
+  width: 100%;
+  background: #000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  color: #ffffff;
+  background: linear-gradient(135deg, #141e30 0%, #243b55 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.container {
+  background: #ffffff;
+  height: fit-content;
+  color: black;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 2px white;
+  position: relative;
+}
+.paddingDiv {
+  padding: 1rem;
+}
+.paddingDiv h1 {
+  color: rgb(27, 151, 218);
+  font-size: 2.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  font-weight: 600;
+  text-align: center;
+  padding: 1rem;
+  text-shadow: 0 0 2px;
+  margin: 0 0 1rem 0;
+}
+.paddingDiv .inputFeild {
+  position: relative;
+}
+.paddingDiv .inputFeild i {
+  position: absolute;
+  top: 10px;
+  right: 2px;
+  font-size: 2rem;
+  transition: scale 0.5s linear;
+  fill: #4caf50;
+}
+.paddingDiv .inputFeild i:hover {
+  cursor: pointer;
+  outline: none;
+}
+.paddingDiv .inputFeild i:focus {
+  scale: 0.9;
+  outline: none;
+}
+
+.paddingDiv .inputFeild input[type="text"] {
+  padding: 0.7rem 0.2rem;
+  width: 100%;
+  border: 1px solid blue;
+  box-shadow: 0 0 1px;
+  outline: none;
+  font-weight: 700;
+  font-size: 1.4rem;
+  font-family: monospace;
+  border-radius: 0.5rem;
+  pointer-events: auto;
+  user-select: text;
+  display: flex;
+  justify-content: center;
+}
+.paddingDiv .button button {
+  width: 55%;
+  padding: 0.7rem 0;
+  margin: 0.8rem 0 1rem 0;
+  border-radius: 0.5rem;
+  background: green;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: monospace;
+  border: none;
+}
+.paddingDiv .button button:hover {
+  cursor: pointer;
+}
+.cheackBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(27, 151, 218);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  font-weight: 600;
+  padding: 1rem;
+  text-shadow: 0 0 2px;
+  padding: 1rem 0.5rem;
+}
+.cheackBox input[type="checkbox"] {
+  height: 1rem;
+  width: 1rem;
+  margin: 0 0.4rem;
+}
+.cheackBox input[type="checkbox"]:hover {
+  cursor: pointer;
+}
+.cheackBox input[type="range"]:hover {
+  cursor: pointer;
+}
+.common {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+}

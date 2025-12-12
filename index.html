@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="tost"></div>
+        <div class="paddingDiv">
+          <h1>✨ <span>password Generator</span></h1>
+          <div class="inputFeild">
+            <input type="text" placeholder="Generate" id="input" readonly/>
+            <i class="ri-file-copy-line copy"  tabindex="0"></i>
+          </div>
+          <div class="button">
+            <button>Generate Random password</button>
+          </div>
+          <div class="cheackBox">
+            <div class="char common">
+              <label for="">Symbol</label>
+              <input type="checkbox" class="symbol" />
+            </div>
+            <div class="number common">
+              <label for="">Number</label>
+              <input type="checkbox" class="numbers" />
+            </div>
+            <div class="length common">
+              <label for="">length</label>
+              <input type="range"  min="0" max="100" value="8" class="inputRange" />
+              <label for="" id="rangeLength"">8</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
