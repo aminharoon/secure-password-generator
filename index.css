@@ -126,3 +126,77 @@ main {
   align-items: center;
   gap: 0.4rem;
 }
+
+@media (max-width: 768px) {
+  main {
+    padding: 1rem;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .paddingDiv h1 {
+    font-size: 2rem;
+  }
+
+  .paddingDiv .inputFeild input[type="text"] {
+    font-size: 1.2rem;
+  }
+
+  .paddingDiv .button button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .paddingDiv {
+    padding: 0.8rem;
+  }
+
+  .paddingDiv h1 {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+  }
+
+  .paddingDiv .inputFeild input[type="text"] {
+    font-size: 1rem;
+    padding: 0.6rem 0.2rem;
+  }
+
+  .paddingDiv .inputFeild i {
+    font-size: 1.5rem;
+    top: 8px;
+  }
+
+  .paddingDiv .button button {
+    font-size: 0.9rem;
+    padding: 0.6rem 0;
+  }
+
+  .cheackBox {
+    padding: 0.8rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .cheackBox input[type="checkbox"] {
+    height: 0.9rem;
+    width: 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .paddingDiv h1 {
+    font-size: 1.3rem;
+  }
+
+  .paddingDiv .inputFeild input[type="text"] {
+    font-size: 0.9rem;
+  }
+
+  .cheackBox {
+    padding: 0.6rem 0.3rem;
+    font-size: 0.85rem;
+  }
+}

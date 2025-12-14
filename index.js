@@ -24,21 +24,24 @@ symbol.addEventListener("change", () => {
     else {
         isChar = false
     }
+    randomPasswordGenerator()
 });
 char.addEventListener("change", () => {
-    console.log(char.checked);
+
     if (char.checked) {
         isNum = true
     }
     else {
         isNum = false
     }
+    randomPasswordGenerator()
 });
 
 range.addEventListener("input", () => {
     let val = range.value
     length = range.value - 1
     rangeLen.innerHTML = range.value
+    randomPasswordGenerator()
 
 });
 
